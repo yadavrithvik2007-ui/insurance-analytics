@@ -14,7 +14,7 @@ SQL analysis of French motor insurance data (678,013 policies, from the freMTPL2
 2. Utilised AI assistance to build a DuckDB database with a cleaned view (claim counts capped at 4, exposure capped at 1, age bands added).
 3. Ran SQL queries with the guidance of AI (aggregation, joins, CTEs, window functions) to compare claim frequency and cost across groups.
 4. Manually interpreted the results, writing findings for each query and ranking the factors by the size of the gaps between groups.
-5. Utilised AI to help structure and present the code cleanly as well as to setup and introduce how Visual Studio Code operates.
+5. Utilised AI to help write and present the code cleanly as well as to setup and introduce how Visual Studio Code operates.
 
 ## Why each query
 
@@ -25,7 +25,7 @@ SQL analysis of French motor insurance data (678,013 policies, from the freMTPL2
 - Q8: Combines frequency and claim size into pure premium (claim cost per exposure year) by brand. This helps show the baseline for pricing for specific groups.
 - Q9 & 10: Rank regions, then compare each one to the portfolio average (relativity). 
 - Q11: Shows which ages the claims come from. 
-- Q12: Finds the costliest segments (age band and fuel type). Segments under 1,000 exposure years are excluded because small groups after the data inconsistently.
+- Q12: Finds the costliest segments (age band and fuel type). Segments under 1,000 exposure years are excluded because small groups affect the data inconsistently.
 - Q13: Checks whether bonus-malus (the claims history score) lines up with claim frequency.
 - Q14: Data quality check on whether the frequency table and claims table agree. 
 - Q15: Groups areas into rural, mixed and urban so the pattern is easier to read.
